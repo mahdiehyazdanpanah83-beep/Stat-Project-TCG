@@ -1,0 +1,5 @@
+test,null_hypothesis,statistic,p_value,df
+Welch two-sample t-test,mu_Early = mu_Advanced,1.8257957843473291,0.06862811946487184,399.0931836155999
+Mann-Whitney sensitivity,equal distributions,81376.0,0.13179360881888708,
+Pearson correlation,rho = 0,-0.0019603853006411524,0.9522383309479872,934.0
+Two-proportion z-test,p_advanced|high = p_advanced|not-high,-1.6043972902053099,0.10862650794567222,
